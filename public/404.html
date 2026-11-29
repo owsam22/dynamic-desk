@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found — DynamicDesk</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0b0d0f" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+        background: #0b0d0f;
+        color: #eef1f3;
+        font-family: ui-sans-serif, system-ui, "Segoe UI Variable", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { width: 100%; max-width: 38rem; }
+      .brand { display: inline-flex; align-items: center; gap: 0.6rem; color: inherit; text-decoration: none; font-weight: 600; }
+      .brand img { width: 28px; height: 28px; border-radius: 6px; }
+      .code { margin: 3rem 0 0; font: 400 0.75rem ui-monospace, "Cascadia Code", Consolas, monospace; letter-spacing: 0.18em; text-transform: uppercase; color: #37d2e2; }
+      h1 { margin: 1rem 0 0; font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1; letter-spacing: -0.04em; font-weight: 600; }
+      p.lead { margin: 1.25rem 0 0; font-size: 1.05rem; line-height: 1.65; color: #9aa3ab; }
+      .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+      .btn { display: inline-flex; align-items: center; height: 3rem; padding: 0 1.25rem; border-radius: 7px; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+      .primary { background: #37d2e2; color: #0b0d0f; }
+      .primary:hover { background: #74e3ef; }
+      .ghost { border: 1px solid rgb(255 255 255 / 0.15); color: #eef1f3; }
+      .ghost:hover { border-color: rgb(255 255 255 / 0.4); }
+      a:focus-visible { outline: 2px solid #37d2e2; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="brand" href="/">
+        <img src="/icon-48.png" alt="" width="28" height="28" />
+        DynamicDesk
+      </a>
+      <p class="code">Error 404</p>
+      <h1>This page isn&rsquo;t on the desktop.</h1>
+      <p class="lead">
+        The address you opened doesn&rsquo;t exist on this site. DynamicDesk — the power-aware live wallpaper manager
+        for Windows — lives on the home page.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="/">Back to DynamicDesk</a>
+        <a class="btn ghost" href="https://github.com/owsam22/dynamic-wallpaper-engine/releases/latest" rel="noopener noreferrer">Download for Windows</a>
+      </div>
+    </main>
+  </body>
+</html>
